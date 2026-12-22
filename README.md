@@ -22,6 +22,12 @@ python3 build.py
 python3 art/build_all.py
 ```
 
+## License
+
+Free to play, use, copy, share and change, for anything noncommercial. **You may not sell the game or use it to make money.** If you share a copy, include the license or a link to it, and keep the copyright notice.
+
+Copyright 2026 0nerror. [PolyForm Noncommercial License 1.0.0](LICENSE.txt). The web fonts are other people's work, loaded from Google Fonts under their own free licenses, and are not covered by this license.
+
 ## More free browser games
 
 - [Pillar Pals](https://0nerror.github.io/pillar-pals/)
